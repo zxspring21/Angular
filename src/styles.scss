@@ -1,0 +1,26 @@
+/* 全域樣式 - 可依需求改用 CSS 變數或主題 */
+:root {
+  --primary: #1976d2;
+  --primary-dark: #0d47a1;
+  --accent: #ff5722;
+  --cart-badge: #e53935;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f5f5f5;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
